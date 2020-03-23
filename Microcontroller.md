@@ -1,0 +1,1 @@
+Delfi-PQ is using an [MSP432](https://www.ti.com/msp432) from Texas Instruments.
