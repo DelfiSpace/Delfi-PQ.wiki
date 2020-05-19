@@ -9,3 +9,5 @@
 [ITU filing procedures for small satellites](https://www.itu.int/en/ITU-R/space/Pages/supportSmallSat.aspx)
 
 [Frequency Registration for Small Satellite Missions](https://www.itu.int/en/ITU-R/space/elearning/presentations/ITU_SSD_030.pdf)
+
+[e-Submission of Satellite Network Filings](https://www.itu.int/ITU-R/space/e-submission)
