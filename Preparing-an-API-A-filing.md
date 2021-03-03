@@ -4,9 +4,10 @@ The API/A filing is the first step to file for new satellite frequencies. The pr
 
 * [Space Caps v9](https://www.itu.int/en/ITU-R/software/Pages/spacecap.aspx): required to create the necessary .mdb file so submit to ITU. **NOTE:** the aplication runs only under Windows.
 
-# Required software
+# Preparing the MDB file
 * Start Space Caps, the application looks like the following screenshot.
 [[Images/preparing_api/initialpage.png|Space Caps initial screen]]
 
-
+* Select the **API** tab and click on **New Notice**
+[[Images/preparing_api/newapi.png|New API]]
 
