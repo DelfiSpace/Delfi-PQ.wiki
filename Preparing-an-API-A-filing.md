@@ -72,6 +72,9 @@ The important fields to consider are:
   * **B2. Beam type**: select if the current communciation channel is used for transmission or reception.
   * **B1a. Beam Designation**: this is a user-friendly beam name (_uplink_ or _downlink_ as an example).
   * **B3a1. Maximum Isotropic Gain**: the maximum antenna gain for this beam specified in dBi.
-  * **B3c1 Co-planar Radiation pattern id**: here a "standard" antenna pattern can be selected. Clicking on the botton allows to open a window listing standard patterns. In case of an omni-directional antenna, please select pattern id _609_ or _610_ (no difference between them). If the antenna used has a specific pattern (patch or high-gain antenna, for example), select field **B3c1. Pattern in the form of equations/diag. See Attach no,**. 
-  * **B3c1. Pattern in the form of equations/diag. See Attach no,**: this field allows to insert an annex number (incremental number identifying all anexes to this filing). A window will open to specify the attachment type and name.
+  * **B3c1 Co-planar Radiation pattern id**: here a "standard" antenna pattern can be selected. Clicking on the botton allows to open a window listing standard patterns. In case of an omni-directional antenna, please select pattern id _609_ or _610_ (no difference between them). If the antenna used has a specific pattern (patch or high-gain antenna, for example), select field **B3c1. Pattern in the form of equations/diag. See Attach no**. 
+  * **B3c1. Pattern in the form of equations/diag. See Attach no**: this field allows to insert an annex number (incremental number identifying all anexes to this filing). A window will open to specify the attachment type and name.
 
+8. Now click on the **B4a. Orbital link**: the following window will show:
+
+[[Images/preparing_api/beam2.png|Orbital link]]
