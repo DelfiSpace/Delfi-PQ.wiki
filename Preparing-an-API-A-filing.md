@@ -6,8 +6,20 @@ The API/A filing is the first step to file for new satellite frequencies. The pr
 
 # Preparing the MDB file
 * Start Space Caps, the application looks like the following screenshot.
+
 [[Images/preparing_api/initialpage.png|Space Caps initial screen]]
 
 * Select the **API** tab and click on **New Notice**
+
 [[Images/preparing_api/newapi.png|New API]]
 
+* The following screen will show up:
+
+[[Images/preparing_api/api1stscreen.png|API 1st screen]]
+
+The important fields to consider are:
+  * **Date**: this is the date of creation (the current day is usually fine)
+  * **A1f1.Notifying administration**: this is the code of the national administration (your country) used to file this application to ITU
+  * **Administration Serial Nbr**: this is an _optional _field identifying your application. Leave blank if unknown.
+  * **Geostationary / Non Geostationary Satellite network**: this specifies the type of satellite network in the filing. Typically this is a Non Geostationary network.
+  * **Notice intended for**: this specifies what is the purpose for this API. Usually this is a new appliction (_Add_) but you can also modify (_Mod_) or suppress (_Sup_) an existing API.
