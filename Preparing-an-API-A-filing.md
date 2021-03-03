@@ -6,6 +6,7 @@ The API/A filing is the first step to file for new satellite frequencies. The pr
 
 # Required software
 * Start Space Caps, the application looks like the following screenshot.
+[[Images/preparing_api/initialpage.png|Space Caps initial screen]]
 
 
 
