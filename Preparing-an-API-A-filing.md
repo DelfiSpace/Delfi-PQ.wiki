@@ -78,3 +78,10 @@ The important fields to consider are:
 8. Now click on the **B4a. Orbital link**: the following window will show:
 
 [[Images/preparing_api/beam2.png|Orbital link]]
+
+  * Ensure the checkbox **The current beam operates with all satellites in all orbits** is checked if this is appropriate for your configuration. For a filing for a single spacecraft, this is the case.
+  * Clock Close and go back to the previous page.
+
+9. Now click on the Group button at the top of the page. This page is used to further configure each beam present in the filing. The following window will show:
+
+[[Images/preparing_api/group1.png|Beam group]]
