@@ -60,4 +60,6 @@ The important fields to consider are:
 [[Images/preparing_api/newnetwork2.png|New Network orbit]]
 
 The important fields to consider are:
-  * **Orbital Plane id**: identifier for the orbits. Start from 1 and increment per each orbit added.
+  * **4m. space station uses sun-synchronous orbit**: select _yes_ or _no_ depending on the dsired orbit.
+  * **4n. local time reference**: select _A_ in case the orbit has an LTAN or _D_ in case of LTDN. This field is compulsory of _yes_ in answered in field **4m** otherwise it can be ignored.
+  * **4o. local time HH:mm:ss**: local time of the ascending / descending node. This field is compulsory of _yes_ in answered in field **4m** otherwise it can be ignored.
