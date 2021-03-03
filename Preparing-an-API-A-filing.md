@@ -22,4 +22,8 @@ The important fields to consider are:
   * **A1f1.Notifying administration**: this is the code of the national administration (your country) used to file this application to ITU
   * **Administration Serial Nbr**: this is an _optional _field identifying your application. Leave blank if unknown.
   * **Geostationary / Non Geostationary Satellite network**: this specifies the type of satellite network in the filing. Typically this is a Non Geostationary network.
-  * **Notice intended for**: this specifies what is the purpose for this API. Usually this is a new appliction (_Add_) but you can also modify (_Mod_) or suppress (_Sup_) an existing API.
+  * **Notice intended for**: this specifies what is the purpose for this API. Usually this is a new appliction (_Add_) but you can also modify (_Mod_) or suppress (_Sup_) an existing API. In the latter two cases, you have to insert the API number in the fiels **BR Identification No. of the Satellite Network to be Modified**.
+
+* If you selected to add a new satellite network, a window like the following one will show:
+
+[[Images/preparing_api/newnetwork.png|New Network]]
