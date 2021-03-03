@@ -63,3 +63,10 @@ The important fields to consider are:
   * **4m. space station uses sun-synchronous orbit**: select _yes_ or _no_ depending on the dsired orbit.
   * **4n. local time reference**: select _A_ in case the orbit has an LTAN or _D_ in case of LTDN. This field is compulsory of _yes_ in answered in field **4m** otherwise it can be ignored.
   * **4o. local time HH:mm:ss**: local time of the ascending / descending node. This field is compulsory of _yes_ in answered in field **4n** otherwise it can be ignored.
+
+7. Now click on the Beam button at the top, the following one will show:
+
+[[Images/preparing_api/beam1.png|New beam]]
+
+The important fields to consider are:
+  * **4m. space station uses sun-synchronous orbit**: select _yes_ or _no_ depending on the dsired orbit.
