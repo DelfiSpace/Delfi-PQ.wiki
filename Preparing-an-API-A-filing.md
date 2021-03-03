@@ -64,9 +64,14 @@ The important fields to consider are:
   * **4n. local time reference**: select _A_ in case the orbit has an LTAN or _D_ in case of LTDN. This field is compulsory of _yes_ in answered in field **4m** otherwise it can be ignored.
   * **4o. local time HH:mm:ss**: local time of the ascending / descending node. This field is compulsory of _yes_ in answered in field **4n** otherwise it can be ignored.
 
-7. Now click on the Beam button at the top, the following one will show:
+7. Now click on the Beam button at the top, this will allow to add communication channels to the filing. A Beam is a communication chanel (uplink or downlink) specific to a certain satellite application. Certain satellites employ different channels on different bands (telemetry downlink in UHF and payload downlink in X-band) but also might have multiple channels in the same band (primary TT&C uplink and secondary TT&C uplink and transponder uplink). Separate every service into a separate channel to simplify the process. The following one will show:
 
 [[Images/preparing_api/beam1.png|New beam]]
 
 The important fields to consider are:
-  * **4m. space station uses sun-synchronous orbit**: select _yes_ or _no_ depending on the dsired orbit.
+  * **B2. Beam type**: select if the current communciation channel is used for transmission or reception.
+  * **B1a. Beam Designation**: this is a user-friendly beam name (_uplink_ or _downlink_ as an example).
+  * **B3a1. Maximum Isotropic Gain**: the maximum antenna gain for this beam specified in dBi.
+  * **B3c1 Co-planar Radiation pattern id**: here a "standard" antenna pattern can be selected. Clicking on the botton allows to open a window listing standard patterns. In case of an omni-directional antenna, please select pattern id _609_ or _610_ (no difference between them). If the antenna used has a specific pattern (patch or high-gain antenna, for example), select field **B3c1. Pattern in the form of equations/diag. See Attach no,**. 
+  * **B3c1. Pattern in the form of equations/diag. See Attach no,**: this field allows to insert an annex number (incremental number identifying all anexes to this filing). A window will open to specify the attachment type and name.
+
