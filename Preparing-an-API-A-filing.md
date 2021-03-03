@@ -42,5 +42,22 @@ The important fields to consider are:
 [[Images/preparing_api/newnetwork1.png|New Network orbit]]
 
 The important fields to consider are:
-  * **A1a. Identity of the network**: here you should type the name of the new satellite. Type a new value and do not click on the dropdown button as the network is new and not already in the database). In case you are modifying an existing network, you can select the name from the dropdown menu.
-  * **A1g. Short Duration Mission**: this does not apply to amateur satellites but for further details please check [here](https://www.iafastro.org/assets/files/static/committees/am-wrc-19-outcome-iaf-20.pdf).
+  * **Orbital Plane id**: identifier for the orbits. Start from 1 and increment per each orbit added.
+  * **4a. Inclin Angle**: orbital plane inclination with 1 single decimal digit.
+  * **4b. Satellites in the plane**: number of satellites used per orbital plane. Set to 1 if you are filing for a single satellite.
+  * **4c. Period ddd**: orbital period in days (max 3 digits). For LEO set to 0.
+  * **4c. Period hh**: orbital period in hours (max 2 digits). Considering an orbit with a 98 minutes period, set the field to 1.
+  * **4c. Period mm**: orbital period in minutes (max 2 digits). Considering an orbit with a 98 minute meriod, set the field to 38.
+  * **4d. Apogee**: orbit apogee in kilometers. The number is expressed in engineering notation with the power of 10 set in field **4d. apog exp**. For a 780 km apogee, set the field to 780.
+  * **4d. Apog exp**: orbit apogee exponent, expressing the power of 10 of the apogee. For a 780 km apogee set the field to 0.
+  * **4e. Perigee**: orbit perigee in kilometers. The number is expressed in engineering notation with the power of 10 set in field **4d. perig exp**. For a 599 km perigee, set the field to 599.
+  * **4d. perig exp**: orbit perigee exponent, expressing the power of 10 of the perigee. For a 599 km perigee set the field to 0.
+  * **4f. Minimum Altitude**: minimum altitud for which the satellite can still be considered operational. This is a consideration from the satellite operator: 100 km (example) can be used to show that the satellite can be considered operational till de-orbiting. The number is expressed in engineering notation with the power of 10 set in field **4f. Min Alt exp**. For a 100 km altitude, set the field to 100.
+  * **4f. Min Alt exp**: minimum altitude exponent, expressing the power of 10 of the perigee. For a 100km minimum altitude set the field to 0.
+
+6. After all the fields have been selected, scroll the orbital information tab to the right, the following one will show:
+
+[[Images/preparing_api/newnetwork2.png|New Network orbit]]
+
+The important fields to consider are:
+  * **Orbital Plane id**: identifier for the orbits. Start from 1 and increment per each orbit added.
