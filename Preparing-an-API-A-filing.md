@@ -115,3 +115,11 @@ The important fields to consider are:
 [[Images/preparing_api/Carrier1.png|Carrierpanel]]
 
 [[Images/preparing_api/frequencies1.png|Frequency panel]]
+
+[[Images/preparing_api/attachment1.png|Attachmentpanel]]
+
+[[Images/preparing_api/EarthStation1.png|Earth Station panel]]
+
+Under the _Edit_ menu, select _New Assoc Earth Station_ to create a new Earth station.
+
+[[Images/preparing_api/EarthStation2.png|Earth Station panel]]
