@@ -102,3 +102,7 @@ The important fields to consider are:
   * **A3a. Operating Administration or Agency**: this field identifies which institution (under the notifying administration, so it is country-specific) is going to operate the satellite.
   * **A3b. Responsible Administration**: this is the administration / agency under which the operating administration or agency is operating. This field depends on the notifying administration, so it is country specific).
   * Selct to which bean or goup of beams this settings apply to: they might be specific to one (or more) beam(s) or be applicable fo rthe whole filing. If they are applicable for the whole filing, specify _Apply to all groups in this notice_.
+
+10. Click on the Emissions button, the following window will show:
+
+[[Images/preparing_api/emission1.png|Emission panel]]
