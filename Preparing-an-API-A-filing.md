@@ -99,4 +99,7 @@ The important fields to consider are:
 
 
 The important fields to consider are:
-  * **C4a. Cls Stn**:
+  * **A2b. Period of validity**: this field specifies for how many years this filing will be valid (from the date of its publication). If the satellite has a short lifetime, a short period of validity will make sure, with no effort, that the filing is suppressed after the satellite stop operating. Launch delays could, for example lead to a longer period of validity. The maximum is 7 years.
+  * **A3a. Operating Administration or Agency**: this field identifies which institution (under the notifying administration, so it is country-specific) is going to operate the satellite.
+  * **A3b. Responsible Administration**: this is the administration / agency under which the operating administration or agency is operating. This field depends on the notifying administration, so it is country specific).
+  * Selct to which bean or goup of beams this settings apply to: they might be specific to one (or more) beam(s) or be applicable fo rthe whole filing. If they are applicable for the whole filing, specify _Apply to all groups in this notice_.
