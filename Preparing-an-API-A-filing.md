@@ -106,3 +106,8 @@ The important fields to consider are:
 10. Click on the Emissions button, the following window will show:
 
 [[Images/preparing_api/emissions1.png|Emission panel]]
+
+The important fields to consider are:
+  * **C7a. Designation of Emissions**: this is the [emissions designator](https://www.itu.int/en/ITU-R/terrestrial/workshops/wrs12/Miscellaneous/Appendix1.pdf). The first 4 fields are compulsory while the last two are optional.
+  * **C8a1/C8b1. Maximum Peak Power**: maximum peak power used for this beam. This is just the emitted power, not the EIRP.
+  * **C8a2/C8b2. Maximum Power Density**: maximum power divided by the necessry bandwidth (not the channel bandwidth) in dB
