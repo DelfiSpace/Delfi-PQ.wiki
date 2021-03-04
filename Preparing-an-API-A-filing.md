@@ -85,3 +85,6 @@ The important fields to consider are:
 9. Now click on the Group button at the top of the page. This page is used to further configure each beam present in the filing. The following window will show:
 
 [[Images/preparing_api/group1.png|Beam group]]
+
+The important fields to consider are:
+  * **C4a. Cls Stn**: Select _EA Earth Station in the Amateur Service_ as this satellite  
