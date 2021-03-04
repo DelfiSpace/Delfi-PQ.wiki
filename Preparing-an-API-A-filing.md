@@ -97,7 +97,6 @@ The important fields to consider are:
 
 [[Images/preparing_api/group2.png|Beam general characteristics]]
 
-
 The important fields to consider are:
   * **A2b. Period of validity**: this field specifies for how many years this filing will be valid (from the date of its publication). If the satellite has a short lifetime, a short period of validity will make sure, with no effort, that the filing is suppressed after the satellite stop operating. Launch delays could, for example lead to a longer period of validity. The maximum is 7 years.
   * **A3a. Operating Administration or Agency**: this field identifies which institution (under the notifying administration, so it is country-specific) is going to operate the satellite.
