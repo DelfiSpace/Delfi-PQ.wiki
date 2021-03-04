@@ -105,4 +105,4 @@ The important fields to consider are:
 
 10. Click on the Emissions button, the following window will show:
 
-[[Images/preparing_api/emission1.png|Emission panel]]
+[[Images/preparing_api/emissions1.png|Emission panel]]
