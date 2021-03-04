@@ -111,3 +111,15 @@ The important fields to consider are:
   * **C7a. Designation of Emissions**: this is the [emissions designator](https://www.itu.int/en/ITU-R/terrestrial/workshops/wrs12/Miscellaneous/Appendix1.pdf). The first 4 fields are compulsory while the last two are optional.
   * **C8a1/C8b1. Maximum Peak Power**: maximum peak power used for this beam. This is just the emitted power, not the EIRP.
   * **C8a2/C8b2. Maximum Power Density**: maximum power divided by the necessry bandwidth (not the channel bandwidth) in dB
+
+[[Images/preparing_api/Carrier1.png|Carrierpanel]]
+
+[[Images/preparing_api/frequencies1.png|Frequency panel]]
+
+[[Images/preparing_api/attachment1.png|Attachmentpanel]]
+
+[[Images/preparing_api/EarthStation1.png|Earth Station panel]]
+
+Under the _Edit_ menu, select _New Assoc Earth Station_ to create a new Earth station.
+
+[[Images/preparing_api/EarthStation2.png|Earth Station panel]]
