@@ -112,6 +112,6 @@ The important fields to consider are:
   * **C8a1/C8b1. Maximum Peak Power**: maximum peak power used for this beam. This is just the emitted power, not the EIRP.
   * **C8a2/C8b2. Maximum Power Density**: maximum power divided by the necessry bandwidth (not the channel bandwidth) in dB
 
-[[Images/preparing_api/carrier1.png|Carrierpanel]]
+[[Images/preparing_api/Carrier1.png|Carrierpanel]]
 
-[[Images/preparing_api/frequency1.png|Frequency panel]]
+[[Images/preparing_api/frequencies1.png|Frequency panel]]
