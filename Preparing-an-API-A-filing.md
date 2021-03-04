@@ -92,3 +92,11 @@ The important fields to consider are:
   * C6. **Polarisation**: select the antenna polarisation used by the beam. _Linear_ polarisation is the most common case. The selection of linear polarisation requires also the selection of a polarisation angle. Considering satellites with limited attitude control, any value would be OK (like 0). _CR Circular Direct Polarisation_ refers to a right-handed polarisation while _CL Circular Indirect Polarisation_ refers to left-handed polarisation. _M Mized Polarisation_ refers to an antenna having a mixed polarisation in the operational beam, such as an omni-directional antenna doing circular polarisation (having thus linear polarisation in certain directions due to the limited axial ratio).
   * **C8f1. Space Station E.I.R.P.**: this fiels should contain the EIRP calculated as the maximum antenna gain plus the maximum output power in dBW.
   * **C11a. Service Area**: this field encodes the area in which this beam would be active. Clicking on the magnifier button allows to select one (or more) areas where the service would be active. FOr services active all over the world (like typical amateur satellites) select _XAA Shared throughout the world_.
+
+10. Now click on the General Characteristics button, the following window will show:
+
+[[Images/preparing_api/group2.png|Beam general characteristics]]
+
+
+The important fields to consider are:
+  * **C4a. Cls Stn**:
