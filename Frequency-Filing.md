@@ -11,3 +11,5 @@
 [Frequency Registration for Small Satellite Missions](https://www.itu.int/en/ITU-R/space/elearning/presentations/ITU_SSD_030.pdf)
 
 [e-Submission of Satellite Network Filings](https://www.itu.int/ITU-R/space/e-submission)
+
+[GIMS tutorial](https://www.itu.int/en/ITU-R/space/Documents/API_how%20to%20capture%20diagrams%20in%20GIMs.pdf)
